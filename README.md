@@ -1,0 +1,2 @@
+# survival-start
+bem vindo 
